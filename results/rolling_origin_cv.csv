@@ -1,0 +1,5 @@
+,Fold 1 (train to 1955-12),Fold 2 (train to 1956-12),Fold 3 (train to 1957-12),Fold 4 (train to 1958-12),Mean MAPE
+Holt-Winters,2.82,3.66,3.68,4.79,3.74
+"SARIMA(1, 1, 0)(0, 1, 1, 12)",1.83,1.62,7.07,7.19,4.43
+"ETS (M,A,M)",3.81,4.66,4.91,8.1,5.37
+Seasonal naive,13.49,10.76,3.14,11.06,9.61

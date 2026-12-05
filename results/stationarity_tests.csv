@@ -1,0 +1,6 @@
+,ADF stat,ADF p,KPSS stat,KPSS p
+Raw series,0.8154,0.9919,1.6513,0.01
+First difference,-2.8293,0.0542,0.0239,0.1
+Log series,-1.717,0.4224,1.6687,0.01
+Log + first difference,-2.7171,0.0711,0.0383,0.1
+Log + first + seasonal (12) diff,-4.4433,0.0002,0.0732,0.1
